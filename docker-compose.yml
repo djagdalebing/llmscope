@@ -1,0 +1,18 @@
+services:
+  collector:
+    build: .
+    image: ghcr.io/djagdalebing/llmscope:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - llmscope-data:/home/llmscope
+    environment:
+      LLMSCOPE_DB: /home/llmscope/llmscope.db
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/healthz"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+
+volumes:
+  llmscope-data:
