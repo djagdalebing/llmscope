@@ -1,0 +1,30 @@
+# databases
+*.db
+*.db-wal
+*.db-shm
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# release artifacts
+RELEASE_NOTES.md
+alerts.jsonl

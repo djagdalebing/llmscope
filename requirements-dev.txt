@@ -1,0 +1,5 @@
+# Pinned so CI is reproducible; bumped by Dependabot.
+pytest==9.0.2
+pytest-cov==7.1.0
+ruff==0.15.21
+mypy==1.20.2
