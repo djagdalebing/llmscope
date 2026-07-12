@@ -5,7 +5,6 @@ from __future__ import annotations
 import math
 
 import pytest
-from tests.conftest import make_llm_trace
 
 from llmscope import quality
 from llmscope.quality import (
@@ -22,6 +21,7 @@ from llmscope.quality import (
     vocabulary_psi,
 )
 from llmscope.store import TraceStore
+from tests.conftest import make_llm_trace
 
 # -- guardrails ---------------------------------------------------------------
 

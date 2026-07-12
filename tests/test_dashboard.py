@@ -6,10 +6,10 @@ from collections.abc import Iterator
 
 import pytest
 from fastapi.testclient import TestClient
-from tests.conftest import make_llm_trace
 
 from llmscope.collector import create_app
 from llmscope.store import TraceStore
+from tests.conftest import make_llm_trace
 
 
 @pytest.fixture

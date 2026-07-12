@@ -6,10 +6,10 @@ import random
 
 import numpy as np
 import pytest
-from tests.conftest import make_llm_trace
 
 from llmscope import analytics
 from llmscope.store import TraceStore
+from tests.conftest import make_llm_trace
 
 
 class TestPercentile:

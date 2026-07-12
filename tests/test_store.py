@@ -4,9 +4,8 @@ from __future__ import annotations
 
 import sqlite3
 
-from tests.conftest import make_llm_trace
-
 from llmscope.store import MIGRATIONS, TraceStore
+from tests.conftest import make_llm_trace
 
 
 def test_migrations_apply_incrementally(tmp_path) -> None:

@@ -5,10 +5,10 @@ from __future__ import annotations
 import asyncio
 
 import pytest
-from tests.conftest import FakeClock
 
 from llmscope.sdk import InMemoryExporter
 from llmscope.trace import Span, Trace, Tracer
+from tests.conftest import FakeClock
 
 
 def test_nested_spans_record_parentage(tracer: Tracer, exporter: InMemoryExporter) -> None:

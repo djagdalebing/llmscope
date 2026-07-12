@@ -8,7 +8,6 @@ import threading
 
 import httpx
 import pytest
-from tests.conftest import FakeClock, make_llm_trace
 
 from llmscope.alerts import (
     AlertEngine,
@@ -20,6 +19,7 @@ from llmscope.alerts import (
     compute_metric,
 )
 from llmscope.store import TraceStore
+from tests.conftest import FakeClock, make_llm_trace
 
 
 class RecordingNotifier:

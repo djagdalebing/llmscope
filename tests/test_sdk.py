@@ -6,7 +6,6 @@ import json
 
 import httpx
 import pytest
-from tests.conftest import make_llm_trace
 
 from llmscope.quality import redact
 from llmscope.sdk import (
@@ -18,6 +17,7 @@ from llmscope.sdk import (
     VirtualClock,
 )
 from llmscope.trace import Tracer
+from tests.conftest import make_llm_trace
 
 
 def _capture_client(received: list[dict]) -> httpx.Client:
